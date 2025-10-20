@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultural Intelligence Resources</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            color: #1e293b;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            color: #1e293b;
+            margin-bottom: 15px;
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            color: #64748b;
+            margin-bottom: 25px;
+        }
+        
+        .tags {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .tag {
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 600;
+        }
+        
+        .tag-blue { background: #dbeafe; color: #1e40af; }
+        .tag-green { background: #dcfce7; color: #166534; }
+        .tag-purple { background: #f3e8ff; color: #6b21a8; }
+        .tag-orange { background: #fed7aa; color: #c2410c; }
+        
+        .download-section {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+        
+        .download-section h2 {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            color: #1e293b;
+        }
+        
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .resource-card {
+            background: #f8fafc;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 25px;
+            transition: all 0.3s ease;
+        }
+        
+        .resource-card:hover {
+            border-color: #3b82f6;
+            box-shadow: 0 5px 20px rgba(59, 130, 246, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        .resource-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        
+        .icon-blue { background: #3b82f6; }
+        .icon-green { background: #22c55e; }
+        .icon-purple { background: #a855f7; }
+        .icon-orange { background: #f97316; }
+        .icon-red { background: #ef4444; }
+        .icon-indigo { background: #6366f1; }
+        
+        .resource-card h3 {
+            font-size: 1.3em;
+            margin-bottom: 10px;
+            color: #1e293b;
+        }
+        
+        .resource-card p {
+            color: #64748b;
+            margin-bottom: 20px;
+            font-size: 0.95em;
+        }
+        
+        .download-btn {
+            display: inline-block;
+            background: #3b82f6;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+        
+        .download-btn:hover {
+            background: #2563eb;
+        }
+        
+        .download-all {
+            background: #1e293b;
+            color: white;
+            padding: 16px 32px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1em;
+            display: inline-block;
+            margin: 30px auto;
+            transition: background 0.3s ease;
+        }
+        
+        .download-all:hover {
+            background: #334155;
+        }
+        
+        .center {
+            text-align: center;
+        }
+        
+        footer {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-top: 40px;
+        }
+        
+        footer h3 {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #1e293b;
+        }
+        
+        footer p {
+            color: #64748b;
+            max-width: 600px;
+            margin: 0 auto 25px;
+        }
+        
+        .cta-btn {
+            background: #3b82f6;
+            color: white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            transition: background 0.3s ease;
+        }
+        
+        .cta-btn:hover {
+            background: #2563eb;
+        }
+        
+        .contact-info {
+            margin-top: 30px;
+            color: #64748b;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2em; }
+            .resource-grid { grid-template-columns: 1fr; }
+            header, .download-section, footer { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Cultural Intelligence Resources</h1>
+            <p class="subtitle">Your toolkit for building cultural intelligence in your organisation</p>
+            <div class="tags">
+                <span class="tag tag-blue">Practical Tools</span>
+                <span class="tag tag-green">Assessment Guides</span>
+                <span class="tag tag-purple">Action Plans</span>
+                <span class="tag tag-orange">Metrics & ROI</span>
+            </div>
+        </header>
+        
+        <div class="download-section">
+            <h2>📥 Download Individual Resources</h2>
+            <p style="color: #64748b; margin-bottom: 20px;">Click on any resource below to download the PDF guide</p>
+            
+            <div class="resource-grid">
+                <div class="resource-card">
+                    <div class="resource-icon icon-blue">🎯</div>
+                    <h3>30-Day CQ Quick Start Guide</h3>
+                    <p>A practical roadmap to begin building cultural intelligence immediately</p>
+                    <a href="#" class="download-btn" onclick="alert('Save this page and replace # with your PDF link'); return false;">Download PDF</a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon icon-green">✓</div>
+                    <h3>CQ Self-Assessment Tool</h3>
+                    <p>Evaluate your current cultural intelligence across three dimensions</p>
+                    <a href="#" class="download-btn" onclick="alert('Save this page and replace # with your PDF link'); return false;">Download PDF</a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon icon-purple">👥</div>
+                    <h3>CQ Conversation Starters</h3>
+                    <p>Questions to build cultural intelligence through dialogue</p>
+                    <a href="#" class="download-btn" onclick="alert('Save this page and replace # with your PDF link'); return false;">Download PDF</a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon icon-orange">📊</div>
+                    <h3>CQ Metrics Tracking Template</h3>
+                    <p>Key performance indicators to measure CQ impact</p>
+                    <a href="#" class="download-btn" onclick="alert('Save this page and replace # with your PDF link'); return false;">Download PDF</a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon icon-red">💡</div>
+                    <h3>Leader's CQ Action Checklist</h3>
+                    <p>Immediate actions leaders can take to build cultural intelligence</p>
+                    <a href="#" class="download-btn" onclick="alert('Save this page and replace # with your PDF link'); return false;">Download PDF</a>
+                </div>
+                
+                <div class="resource-card">
+                    <div class="resource-icon icon-indigo">📚</div>
+                    <h3>Recommended Reading & Resources</h3>
+                    <p>Curated resources to deepen your CQ knowledge</p>
+                    <a href="#" class="download-btn" onclick="alert('Save this page and replace # with your PDF link'); return false;">Download PDF</a>
+                </div>
+            </div>
+            
+            <div class="center" style="margin-top: 40px;">
+                <a href="#" class="download-all" onclick="alert('Save this page and replace # with your complete resource pack link'); return false;">⬇️ Download Complete Resource Pack</a>
+            </div>
+        </div>
+        
+        <footer>
+            <h3>Ready to Start Your CQ Journey?</h3>
+            <p>Cultural intelligence is not a destination—it's a continuous practice. Start with one resource today, and commit to building your CQ one conversation, one decision, one system at a time.</p>
+            <a href="#" class="cta-btn" onclick="alert('Add your consultation booking link here'); return false;">Schedule Follow-Up Consultation</a>
+            <div class="contact-info">
+                <p style="margin-top: 20px;"><strong>Questions? Need custom resources for your organisation?</strong></p>
+                <p>Contact us for personalised CQ development support</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
